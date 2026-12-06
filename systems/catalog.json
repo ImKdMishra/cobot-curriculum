@@ -1,0 +1,37 @@
+{
+  "project": "cobot-curriculum",
+  "systems": [
+    {
+      "id": "industry-needs",
+      "name": "Industry Needs Assessment",
+      "type": "research",
+      "description": "Documented cobot skill gaps in Washington state and nationally",
+      "status": "planned",
+      "output": "docs/Systems/Industry Needs Assessment.md"
+    },
+    {
+      "id": "existing-course-survey",
+      "name": "Existing Course Survey",
+      "type": "research",
+      "description": "Survey of existing cobot/HRI university courses and their SLO mapping",
+      "status": "planned",
+      "output": "docs/Systems/Existing Course Survey.md"
+    },
+    {
+      "id": "abet-slo-framework",
+      "name": "ABET SLO Framework",
+      "type": "research",
+      "description": "Mapping of ABET EAC Student Learning Outcomes to cobot competencies",
+      "status": "planned",
+      "output": "docs/Systems/ABET SLO Framework.md"
+    },
+    {
+      "id": "ur5e-capability-inventory",
+      "name": "UR5e Capability Inventory",
+      "type": "hardware",
+      "description": "Inventory of UR5e robot capabilities and UR Education resources for lab tasks",
+      "status": "planned",
+      "output": "docs/Systems/UR5e Capability Inventory.md"
+    }
+  ]
+}
