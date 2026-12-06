@@ -4,7 +4,7 @@ type: index
 date: 2026-12-05
 status: active
 tags: [cobot-curriculum, engineering-education, index]
-git_commit: TBD
+git_commit: b48df24
 ---
 # Engineering Education Research — Index
 

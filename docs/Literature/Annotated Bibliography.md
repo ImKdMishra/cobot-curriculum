@@ -4,7 +4,7 @@ type: literature
 date: 2026-12-05
 status: active
 tags: [cobot-curriculum, literature]
-git_commit: TBD
+git_commit: b48df24
 ---
 # Annotated Bibliography — cobot-curriculum
 

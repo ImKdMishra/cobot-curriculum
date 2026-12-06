@@ -4,7 +4,7 @@ type: method
 date: 2026-12-05
 status: planned
 tags: [cobot-curriculum, literature-survey, method]
-git_commit: TBD
+git_commit: b48df24
 ---
 # Method: Literature Survey
 

@@ -7,7 +7,7 @@ tags: [cobot-curriculum, abet, slo, system]
 related:
   - "[[Industry Needs Assessment]]"
   - "[[SLO Mapping]]"
-git_commit: TBD
+git_commit: b48df24
 ---
 # System: ABET SLO Framework
 

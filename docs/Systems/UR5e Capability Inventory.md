@@ -6,7 +6,7 @@ status: planned
 tags: [cobot-curriculum, ur5e, hardware, system]
 related:
   - "[[Existing Course Survey]]"
-git_commit: TBD
+git_commit: b48df24
 ---
 # System: UR5e Capability Inventory
 

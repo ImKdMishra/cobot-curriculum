@@ -4,7 +4,7 @@ type: decisions
 date: 2026-12-05
 status: active
 tags: [cobot-curriculum, decisions]
-git_commit: TBD
+git_commit: b48df24
 ---
 # Decisions Log — cobot-curriculum
 

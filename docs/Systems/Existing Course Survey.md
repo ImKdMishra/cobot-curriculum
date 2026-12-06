@@ -7,7 +7,7 @@ tags: [cobot-curriculum, existing-courses, system]
 related:
   - "[[Industry Needs Assessment]]"
   - "[[ABET SLO Framework]]"
-git_commit: TBD
+git_commit: b48df24
 ---
 # System: Existing Course Survey
 

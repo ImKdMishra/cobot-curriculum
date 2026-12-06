@@ -4,7 +4,7 @@ type: questions
 date: 2026-12-05
 status: active
 tags: [cobot-curriculum, questions]
-git_commit: TBD
+git_commit: b48df24
 ---
 # Open Questions — cobot-curriculum
 

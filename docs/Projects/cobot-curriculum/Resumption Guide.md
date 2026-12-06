@@ -4,7 +4,7 @@ type: infrastructure
 date: 2026-12-05
 status: active
 tags: [cobot-curriculum, resumption]
-git_commit: TBD
+git_commit: b48df24
 ---
 
 # Resumption Guide — cobot-curriculum

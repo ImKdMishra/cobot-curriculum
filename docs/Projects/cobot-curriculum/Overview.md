@@ -7,7 +7,7 @@ tags: [cobot-curriculum, engineering-education, overview]
 related:
   - "[[Plan]]"
   - "[[Open Questions]]"
-git_commit: TBD
+git_commit: b48df24
 ---
 # Project Overview — cobot-curriculum
 
