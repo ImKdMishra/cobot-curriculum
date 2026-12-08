@@ -4,7 +4,7 @@ type: questions
 date: 2026-12-08
 status: active
 tags: [cobot-curriculum, questions]
-git_commit: 318e543
+git_commit: 4beb0eb
 ---
 # Open Questions — cobot-curriculum
 
@@ -33,3 +33,23 @@ git_commit: 318e543
 
 > [!question] Inter-rater reliability for job-posting coding (2026-12-08)
 > Recruit a second coder for ≥5 postings and report Cohen's κ before publication?
+
+> [!question] Paper section 6 mismatch (2026-12-08)
+> The introduction's roadmap says Section 6 covers the generalizable framework, but
+> main.tex inputs sections/results as Section 6. Rename the section or change the roadmap?
+
+> [!question] Week sequence conflict (2026-12-08)
+> The ABET SLO Framework puts dynamics in Wk 1 and force/impedance in Wk 3–4. The
+> provisional sequence in Industry Needs Assessment has them in Wk 6. Which one stands?
+
+> [!question] Prerequisite overlap (2026-12-08)
+> The introduction says Industrial Robotics already covers frame transformations and
+> forward kinematics, yet SLO Topics 1–2 teach both. Recast them as review/extension?
+
+> [!question] SLO 3 and SLO 5 activities (2026-12-08)
+> Which deliverable covers communication (lab report vs design presentation)? Should
+> the Wk 8 workspace-design lab become a team project?
+
+> [!question] Competency statements (2026-12-08)
+> Mapping Methodology step 3 calls for an action-verb competency statement per
+> topic; none are written yet.

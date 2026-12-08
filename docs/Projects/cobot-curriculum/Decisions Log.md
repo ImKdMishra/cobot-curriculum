@@ -4,7 +4,7 @@ type: decisions
 date: 2026-12-08
 status: active
 tags: [cobot-curriculum, decisions]
-git_commit: 318e543
+git_commit: 4beb0eb
 ---
 # Decisions Log — cobot-curriculum
 
@@ -45,3 +45,19 @@ git_commit: 318e543
 > [!decision] AI / robot learning (K) out of scope
 > One case-study lecture only.
 > Rationale: requires ML/GPU prerequisites; concentrated in WA aerospace/startup R&D roles.
+
+> [!decision] Two-pillar course justification (2026-12-08, 87d2082)
+> Topics are justified by industry demand (>50% of engineer-tier postings) or by
+> technical necessity (force/impedance control, frames, workspace design, ISO/TS 15066).
+> Rationale: postings under-specify what cobot deployment physically requires.
+
+> [!decision] 2DOF theory, 6DOF application (2026-12-08)
+> Lectures derive theory on a 2DOF planar two-link model; labs apply it on the UR5e.
+
+> [!decision] PLC/industrial networks excluded from course scope (2026-12-08)
+> Recommended as a co-requisite or companion course instead.
+> Supersedes the earlier CORE classification of skill D in [[Industry Needs Assessment]].
+> Rationale: cobot-specific elective, not an industrial automation course.
+
+> [!decision] Antunes2024 citation corrected against the publisher page (2026-12-08)
+> Four authors (adds Gaspar, P. D.; third author is Lima de Aguiar, M.); pages 34–51.
