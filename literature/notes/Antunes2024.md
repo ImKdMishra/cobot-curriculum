@@ -4,7 +4,7 @@ type: literature
 date: 2026-12-08
 status: active
 tags: [cobot-curriculum, literature, cobot-education, lab-based, UR3e]
-git_commit: TBD
+git_commit: 87d2082
 ---
 # Antunes2024 — A Laboratory-Based Multidisciplinary Approach for Effective Education and Training in Industrial Collaborative Robotics
 
