@@ -4,7 +4,7 @@ type: literature
 date: 2026-12-08
 status: partial
 tags: [cobot-curriculum, literature, ABET, accreditation, robotics-education, program-criteria]
-git_commit: TBD
+git_commit: 18e58e5
 ---
 # Esposito2025b — ABET's New Accreditation Criteria for Robotics and Mechatronics Engineering: A Summary [Industry Activities]
 
