@@ -1,10 +1,10 @@
 ---
 project: cobot-curriculum
 type: decisions
-date: 2026-12-05
+date: 2026-12-08
 status: active
 tags: [cobot-curriculum, decisions]
-git_commit: b48df24
+git_commit: 318e543
 ---
 # Decisions Log — cobot-curriculum
 
@@ -26,3 +26,22 @@ git_commit: b48df24
 
 > [!decision] Course structure: 10+10
 > 10 lectures + 10 labs, with each lecture feeding directly into the weekly lab.
+
+> [!decision] Job-posting coding scheme (2026-12-08)
+> 11 fixed skill categories (A–K); required and preferred skills weighted equally.
+> Tier: E = engineer title, no sub-bachelor's path; T = technician/HS minimum;
+> U = programmer/application roles with an associate's/experience substitute.
+> Rationale: transparent and reproducible; full rules are in data/job-postings-coded.md.
+
+> [!decision] Topic classification thresholds (2026-12-08)
+> CORE >50%, SUPPORTING 25–50%, OPTIONAL <25% of engineer-tier postings (n=17).
+> Rationale: the course is a senior *engineering* elective, so the engineer tier sets priority.
+
+> [!decision] Retain frames/TCP/payload (B) and HRC principles (J) despite low frequency
+> Teach as enabling content inside CORE labs.
+> Rationale: B is a safety prerequisite on the UR5e and likely assumed by employers;
+> J is what distinguishes a cobot course from the Industrial Robotics prerequisite.
+
+> [!decision] AI / robot learning (K) out of scope
+> One case-study lecture only.
+> Rationale: requires ML/GPU prerequisites; concentrated in WA aerospace/startup R&D roles.

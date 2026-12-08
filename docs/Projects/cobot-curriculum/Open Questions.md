@@ -1,10 +1,10 @@
 ---
 project: cobot-curriculum
 type: questions
-date: 2026-12-05
+date: 2026-12-08
 status: active
 tags: [cobot-curriculum, questions]
-git_commit: b48df24
+git_commit: 318e543
 ---
 # Open Questions — cobot-curriculum
 
@@ -22,3 +22,14 @@ git_commit: b48df24
 
 > [!question] UR Education resources
 > Which UR Education portal modules are available and appropriate for the lab sequence?
+
+> [!question] Prerequisite coverage of PLC integration and frames/TCP (2026-12-08)
+> Does Industrial Robotics already teach PLC/robot I/O and frames/TCP? This decides how
+> much of CORE skill D and OPTIONAL skill B the elective must cover.
+
+> [!question] Add vision and commissioning as named topics? (2026-12-08)
+> Three CORE skills (vision, PLC/networks, commissioning) have no topic in the PLAN.md
+> preliminary list; "Robot dynamics" has weak industry signal.
+
+> [!question] Inter-rater reliability for job-posting coding (2026-12-08)
+> Recruit a second coder for ≥5 postings and report Cohen's κ before publication?
