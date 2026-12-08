@@ -35,7 +35,7 @@ without 6DOF complexity. Labs apply those concepts on the UR5e (6DOF) in
 real hardware tasks. This two-layer structure — 2DOF theory, 6DOF application
 — appears throughout the course.
 
-## ABET EAC Student Learning Outcomes (exact wording, 2019)
+## ABET EAC Student Learning Outcomes (exact wording, 2025–26)
 - **SLO 1:** Ability to identify, formulate, and solve complex engineering problems
   by applying principles of engineering, science, and mathematics
 - **SLO 2:** Ability to apply engineering design to produce solutions that meet
@@ -44,16 +44,19 @@ real hardware tasks. This two-layer structure — 2DOF theory, 6DOF application
   economic factors
 - **SLO 3:** Ability to communicate effectively with a range of audiences
 - **SLO 4:** Ability to recognize ethical and professional responsibilities in
-  engineering situations and make informed judgments, with consideration
-  of the impact of engineering solutions in global, economic,
+  engineering situations and make informed judgments, which must consider
+  the impact of engineering solutions in global, economic,
   environmental, and societal contexts
 - **SLO 5:** Ability to function effectively on a team whose members together
-  provide leadership, create a collaborative and inclusive environment,
+  provide leadership, create a collaborative environment,
   establish goals, plan tasks, and meet objectives
 - **SLO 6:** Ability to develop and conduct appropriate experimentation, analyze
   and interpret data, and use engineering judgment to draw conclusions
 - **SLO 7:** Ability to acquire and apply new knowledge as needed, using
   appropriate learning strategies
+
+> Source: ABET 2025-26 Criteria for Accrediting Engineering Programs.
+> Cite as \cite{ABET2025} in the paper.
 
 ## SLO Mapping Table
 
