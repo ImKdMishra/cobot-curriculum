@@ -16,9 +16,9 @@ robotics for senior engineering students, publishable at ASEE or IEEE Education.
 ## Research Phases
 
 ### Phase 1 — Industry Needs Assessment (CQ1)
-- [ ] Run llm-research-agent: search for cobot workforce demand reports, WA state
-- [ ] Search NSF, DOL, NIST reports on cobot adoption
-- [ ] Contact WWU industry advisory board if applicable
+- [x] Run llm-research-agent: search for cobot workforce demand reports, WA state (closed 2026-12-08 — superseded by job-posting analysis; workforce reports deferred to supplementary round)
+- [x] Search NSF, DOL, NIST reports on cobot adoption (closed 2026-12-08 — deferred to supplementary round: A3 / IFR / NIST MEP)
+- [x] Contact WWU industry advisory board if applicable (closed 2026-12-08 — not contacted; no primary data this phase)
 - [x] Synthesize: skill categories, frequency, priority (2026-12-08, 675d314)
 - [x] Output: docs/Systems/Industry Needs Assessment.md
 
@@ -31,7 +31,7 @@ robotics for senior engineering students, publishable at ASEE or IEEE Education.
 
 ### Phase 3 — ABET SLO Mapping (CQ2)
 - [ ] List all current ABET EAC Student Learning Outcomes
-- [ ] Map industry skills (Phase 1) → ABET SLOs
+- [x] Map industry skills (Phase 1) → ABET SLOs (partial — v1 only, pending CQ3; 2026-12-08)
 - [ ] Cross-check with existing courses (Phase 2)
 - [ ] Select SLOs most appropriate for a cobot elective
 - [ ] Output: docs/Systems/ABET SLO Framework.md
@@ -52,7 +52,7 @@ robotics for senior engineering students, publishable at ASEE or IEEE Education.
 - [ ] Submit to ASEE Annual Conference
 
 ## Current Priority
-Phase 1 — Industry Needs Assessment
+Phase 2 — Existing Course Survey (CQ3) + Phase 3 continuation (CQ2 refinement)
 
 ## Open Questions
 See: docs/Projects/cobot-curriculum/Open Questions.md
