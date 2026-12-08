@@ -102,7 +102,7 @@ https://ieeexplore.ieee.org/document/11157807
 > Summary of the first ABET robotics and mechatronics program criteria (2024–25). Must read
 > for CQ2.
 > Tags: [ABET, robotics-education, accreditation]
-> Reading note: [[curriculum-design-methods-search]]
+> Reading note: [[Esposito2025b]] (partial: full text pending; criteria quoted from ABET 2025–26 document)
 
 **Ajaykumar2023** — Ajaykumar, G., Hager, G. D., & Huang, C.-M. (2023). Curricula for Teaching End-Users
 to Kinesthetically Program Collaborative Robots. *PLOS ONE*, 18(12), e0294786. doi:10.1371/journal.pone.0294786
