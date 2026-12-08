@@ -3,7 +3,7 @@ project: cobot-curriculum
 type: data
 date: 2026-12-08
 tags: [cobot-curriculum, industry-needs, coded-data]
-git_commit: TBD
+git_commit: 675d314
 ---
 # Job Postings — Coded Data
 
